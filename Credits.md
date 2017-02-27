@@ -1,4 +1,4 @@
-MAL Updater OS X uses the following open source frameworks and classes. Note that this applications license do not apply to these classes/libraries/frameworks. This information is current as of 2.3-dev.
+MAL Library uses the following open source frameworks and classes. Note that this applications license do not apply to these classes/libraries/frameworks. 
 
 * [Atarashii API](https://bitbucket.org/ratan12/atarashii-api) - Not included, but MAL Updater OS X uses this unofficial MAL API to make update functionality possible. Licensed under Apache Public License 2.0
 
@@ -7,3 +7,5 @@ MAL Updater OS X uses the following open source frameworks and classes. Note tha
 * [RestSharp](http://restsharp.org) - Used to perform web requests - Licensed under Apache Public License 2.0
 
 * Toolbar icons from [gemicon.net](http://gemicon.net)
+
+* Season data provided from [Taiga](http://taiga.moe)
