@@ -9,3 +9,5 @@ MAL Library uses the following open source frameworks and classes. Note that thi
 * Toolbar icons from [gemicon.net](http://gemicon.net)
 
 * Season data provided from [Taiga](http://taiga.moe)
+
+To see a list of people who donated to the development of this program, [click here](https://github.com/Atelier-Shiori/malupdaterosx-cocoa/wiki/Credits)
