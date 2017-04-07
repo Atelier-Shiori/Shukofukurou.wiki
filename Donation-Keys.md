@@ -4,8 +4,8 @@ The donation key requires online activation to work and MAL Library will check t
 
 ![](http://skitch.chikorita157.com/2017-01-04_13-08-17.png)
 
-You can obtain a donation key by [donating](http://mallibrary.ateliershiori.moe/donate/) a minimum of 5 dollars via PayPal or supporting us on Patreon. You may use the key on many Macs you want, but you may not share it. If you are caught sharing it, the key will be revoked. The key will be sent to you within 24 hours after the transaction is cleared. The donation keys for MAL Updater OS X is valid for MAL Library.
+You can obtain a donation key by [donating](http://malupdaterosx.ateliershiori.moe/donate/) a minimum of 5 dollars via PayPal or supporting us on Patreon. You may use the key on many Macs you want, but you may not share it. If you are caught sharing it, the key will be revoked. The key will be sent to you within 24 hours after the transaction is cleared. The donation keys for MAL Updater OS X is valid for MAL Library.
 
-If you lost your key, you can retrieve it [here](http://mallibrary.ateliershiori.moe/lostkey.php).
+If you lost your key, you can retrieve it [here](http://malupdaterosx.ateliershiori.moe/lostkey.php).
 
 If you are developing a fork, please set up your own Atarashii-API server. The default API server is only for official copies of MAL Library, MAL Updater OS X and Hachidori.
