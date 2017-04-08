@@ -32,10 +32,10 @@ Here are the functionality available:
 ## Login
 Allows you to login or log out of your account. Credentials are saved in the login Keychain.
 
-## Software Updates (Non-Appstore Version)
+# Software Updates (Non-Appstore Version)
 * Automatically Check for Updates - MAL Library will check for new updates automatically
 * Send anonymous system profile - Sends system information (CPU, memory, macOS version) and the version of MAL Library when you update. No personal information is sent.
 * Automatically download new updates - MAL Library will download new updates automatically. When you quit MAL Library, it will install the new version.
 
-## Advanced
+# Advanced
 * API Settings - Allows you to specify an MAL API server to use. 
