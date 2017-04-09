@@ -8,6 +8,7 @@ MAL Library uses the following open source frameworks and classes. Note that thi
 * [MASPreferences](https://github.com/shpakovski/MASPreferences) - Preferences UI - Licensed under the BSD License
 * [MSWeakTimer](https://github.com/mindsnacks/MSWeakTimer) - Licensed under MIT License
 * [PFMoveApplication](https://github.com/potionfactory/LetsMove) - Used to move the application to the Applications folder - Licensed under Public Domain
+* [PXSourceList](https://github.com/Perspx/PXSourceList) - Licensed under BSD License
 * [SSKeychain](https://github.com/soffes/sskeychain) - Used to store account information. Licensed under MIT License
 * Toolbar icons from [gemicon.net](http://gemicon.net)
 
