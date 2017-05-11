@@ -1,3 +1,4 @@
+# Importing from Other Sites
 In MAL Library 2.1, you can import lists from other services.
 
 Here are the formats that MAL Library supports:
