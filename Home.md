@@ -1,4 +1,4 @@
-MAL Library is a native MyAnimeList tracker for OS X. It's written entirely in Objective C. This wiki contains all the help topics for this program.
+MAL Library is a native MyAnimeList tracker for OS X. It's written entirely in Objective C. This wiki contains all the help topics for this program for version 2.0. For 2.1 or later, please refer to the help in MAL Library.
 
 Contributing? Please follow [NYTimes's Objective C Style Guide](https://github.com/NYTimes/objective-c-style-guide/blob/master/README.md)
 
